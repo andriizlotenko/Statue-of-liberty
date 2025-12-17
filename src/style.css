@@ -1,0 +1,29 @@
+/* Скидаємо всі стандартні відступи */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Робимо тіло сторінки на весь екран і забороняємо прокрутку */
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Цей рядок прибирає смуги прокрутки! */
+  background-color: #1a1a1a;
+}
+
+/* Налаштування контейнера, якщо він є */
+#app {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Canvas має бути блоковим елементом, щоб не було відступів знизу */
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
